@@ -3,15 +3,14 @@ body{
     font-family:'Roboto', 'Open Sans', Arial, sans-serif;
     line-height: 1.5em;
 }
-
 *{  /* TOUT QU'IL N'Y AIT PAS D'ESPACE A LINTERIEUR NI A L'EXTERIEUR DE TOUS LES ELEMENTS HTML */
     padding: 0;
     margin: 0;
 
 }/*MA BARRE DE RECHERCHE SUR LA BARRE DE NAVIGARION  */
 .nav-link.active {
- color:maroon;       /* couleur spéciale pour le lien actif */
-  padding: 10px;
+ color: #ab5628;       /* couleur spéciale pour le lien actif */
+
 }
 .navbar-menu{
   display: flex;
@@ -36,35 +35,31 @@ body{
   position: absolute;
   left: 10px;
   color: #77462e;
-
+  
 }
 .search-bar button:hover{
    background-color: #b7845d;
-   box-shadow: 2px 2px #2c2c2c;
-   transform: translateX(-10px) scale(1.1);
+   transform:scale(1);
 }
 .search-bar input[type="text"] {
-  padding: 8px 20px 6px 35px; /* espace pour la loupe */
+  padding: 9px 20px 8px 35px; /* espace pour la loupe */
   border: 1px solid #ccc;
   border-radius: 4px 0 0 4px;
   outline: none;
   border-radius: 10px;
 }
-
-.search-bar button {
+.search-bar button{
   padding: 8px 20px;
-  border: none;
-  background-color: #884e2e;
+  background: rgba(173, 65, 7, 0.25); /* couleur translucide */
+  background: linear-gradient(to bottom, rgba(255,255,255,0.05), rgb(173, 65, 7));
+  border: 1px solid rgba(255, 255, 255, 0.3); /* bordure subtile */
   color: white;
   border-radius: 0 4px 4px 0;
   cursor: pointer;
   border-radius: 10px;
   transition: 0.3s;
 }
-.search-bar button :hover{
-  background-color: #ded6d6;
-  box-shadow: 5px 5px 5px 5px rgba(82, 79, 79, 0.1);
-}
+
 .navbar-acc{
     gap: 7%;
     display: flex;
@@ -74,8 +69,8 @@ body{
     box-shadow: 5px 5px 5px 5px rgba(82, 79, 79, 0.1);
     border-radius: 7px;
     background-color: blanchedalmond;
-    padding-bottom: 5px;
-    padding-top: 5px;
+    padding-bottom: 15px;
+    padding-top: 20px;
     padding-right: 18.1%;
     position: fixed;
     z-index: 1;
@@ -84,44 +79,46 @@ body{
     margin-left: -0.8%;
     margin-right: -0.8%;
     width: 100%;
-    padding-top: 1%;
 }
+
+/* ligne invisible au départ */
+.navbar-acc li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px; /* place la ligne juste sous le texte */
+      width: 0;
+      top: 80%;
+      height: 1.5px;
+      background-color:#ab5628; ;
+      transition: width 0.3s ease; /* animation fluide */
+    }
+
+    /* au survol, la ligne s'étend */
+.navbar-acc ul li a:hover::after {
+      width: 100%;
+    }
+
 .navbar-acc ul li a{
    transition:0.1s ease-in-out;
 }
 .navbar-acc ul li a:hover {   /* POUR CREER UN EFFET DE SURVOL SUE LE MENU DE NAVIGATION DE L'ACCUEIL */
-    color:maroon;               /* texte devient blanc */
+    color:#ab5628; ;               /* texte devient blanc */
     padding-top: 10px;
     padding-left: 5px;
     padding-right: 5px;
-    transform: translateY(-10px) scale(1.1);  
-    background-color: #edac7a;
-
-
+    transform: none !important;  
 }
 
-nav ul li a:hover {   /* POUR CREER UN EFFET DE SURVOL SUE LE MENU DE NAVIGATION */
-    color: whitesmoke;                 /* texte devient blanc */
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
-    text-decoration: underline;
-
-
-
-}
 /* =========================================================================================================== */
 .banner {      /* MON IMAGE D'ACCUEIL */
    position: relative; /* Permet de placer les calques en absolu à l’intérieur */
    height: 90vh; /* Hauteur du banner (90% de la hauteur de l’écran) */
-   border-radius: 10px; /* Coins arrondis */
    overflow: hidden; /* Cache ce qui dépasse du banner */ 
    text-align: center; /* Centre le texte */ 
    color: white; /* Texte en blanc */ 
-   margin-left: 5px;
-   margin-right: 5px;
-   box-shadow: 5px 5px 5px rgba(82, 79, 79, 0.1); /* Ombre autour du banner */ 
+   box-shadow: 5px 5px 5px rgba(82, 79, 79, 0.1); /* Ombre autour du banner */
+   margin-top: 1%; 
 }
 
 /* Calques d’images */
@@ -250,28 +247,49 @@ li:hover , a:hover{ /* POUR FAIRE UN SURVOL SUR LA LISTE DU MENU NAVBAR*/
     position: fixed;
     z-index: 1;
     margin-top: -1px;
-    
+}
+
+/* ligne invisible au départ */
+.navbar ul li a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px; /* place la ligne juste sous le texte */
+      width: 0;
+      top: 100%;
+      height: 1.4px;
+      background-color: #ab5628; ;
+      transition: width 0.3s ease; /* animation fluide */
+    }
+
+    /* au survol, la ligne s'étend */
+.navbar ul li a:hover::after {
+      width: 100%;
+    }
+
+.navbar ul li a{
+   transition:0.1s ease-in-out;
+}
+.navbar ul li a:hover {   /* POUR CREER UN EFFET DE SURVOL SUE LE MENU DE NAVIGATION DE L'ACCUEIL */
+    color: #ab5628;                /* texte devient marron */
+    padding-top: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+   
+}
+
+nav ul li a:hover {   /* POUR CREER UN EFFET DE SURVOL SUE LE MENU DE NAVIGATION */
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
 }
 iframe {
   border-radius: 10px;
   border: 5px solid grey;
   padding: 0;
 }
-.navbar ul li a {
-  transition:0.1s ease-in-out;
-}
-.navbar ul li a:hover{
-  transform: translateY(-10px) scale(1.1); 
-  background-color: #edac7a;
-}
-nav ul li a:hover {   /* POUR CREER UN EFFET DE SURVOL SUE LE MENU DE NAVIGATION D'AUTRES PAGES*/
-    color: maroon;                 /* texte devient blanc */
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
 
-}
 .login a{
   font-weight: 1  ;
   color: black;
@@ -383,26 +401,56 @@ h1:nth-child(4) { animation-delay: 0.9s; }
     gap: 30px;
 }
 .button-voir{         /* BUTTON "VOIR" */
-   background-color:rgb(232, 182, 117);
+   background: rgba(173, 65, 7, 0.25); /* couleur translucide */
+  background: linear-gradient(to bottom, rgba(255,255,255,0.05), rgb(173, 65, 7));
     color: white;
     border-radius: 15px;
     padding: 15px;
     padding-bottom: 10px;
     font-size: 15px;
     justify-content: center;
+    transition: 0.3s ease;
 
 }
-.scroll{ /* LE TEXTE QUI DEFILE SUR MON MON BANNER */
-  width: 19%;
-  height: 3px;
-  background-color: transparent;
+.button-voir:hover{
+   background-color: #b7845d;
+   transform:scale(1);
+}
+.scroll {
+  width: 10%; /* largeur totale */
+  overflow: hidden; /* cache le texte qui sort */
   border: none;
-  align-items :start;
-  box-shadow: none;
-  margin-top: 20px;
+  background: transparent;
+  box-shadow: none !important;
+  margin-top: 1%;
+}
+
+.defile {
+  display: inline-block;
+  white-space: nowrap;
+  color: aliceblue;
+  font-family: 'Roboto', 'Open Sans', Arial, sans-serif;
+  font-size: 18px;
+  animation: defilement 10s linear infinite;
+}
+
+.defile i {
+  color: rgb(225, 148, 65);
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+@keyframes defilement {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
 }
 .button-achat{  /* BOUTON AJOUTER */
-    background-color: rgb(232, 182, 117);
+  background: rgba(173, 65, 7, 0.25); /* couleur translucide */
+  background: linear-gradient(to bottom, rgba(255,255,255,0.05), rgb(173, 65, 7));
     color: white;
     border-radius: 15px;
     padding: 15px;
@@ -410,27 +458,36 @@ h1:nth-child(4) { animation-delay: 0.9s; }
     font-size: 15px;
     justify-content: center;
 }
-.button-banner{ /* BOUTON DECOUVRIR */
-    background: linear-gradient(to bottom, #cbcaca, #ba6b22);
+.button-achat:hover{
+   background-color: #b7845d;
+   transform:scale(1);
+}
+.navbar-acc a {
+      position: relative;
+      text-decoration: none; /* enlève le soulignement par défaut */
+    }
+/* ligne invisible au départ */
+
+.button-banner { /* BOUTON DECOUVRIR */
+    background: rgba(173, 65, 7, 0.25); /* couleur translucide */
+    background: linear-gradient(to bottom, rgba(255,255,255,0.05), rgb(173, 65, 7));
     color: white;
-    border-radius: 9px;
+    border-radius: 50px;
+    border: 2px solid rgba(255, 255, 255, 0.3); /* bordure subtile */
     margin-left: 2%;
     margin-top: 20%;
-    padding-left: 2%;
-    padding-top: 1%;
-    padding-bottom: 1%;
-    padding-right: 2%; 
-    opacity: 0;/* Animation */
+    padding: 1% 2.5%;
+    opacity: 0; /* Animation */
     animation: fadeSlide 1s forwards ease-in-out;
-    transition:0.3s;
-    box-shadow: 5px 5px 3px #2c2c2c;
-    
+    transition: 0.3s ease;
+    /* Effet glassmorphism */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    /* Ombre pour relief */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
 }
-/* Effet zoom et changement de couleur */
 .button-banner:hover {
-  color: black;
-  transform:  translateY(-10px) scale(1.5);
-  box-shadow: 15px 15px 15px 15px rgba(0,0,0,0.2);
+    background: linear-gradient(to bottom, rgba(255,255,255,0.2), rgba(183, 83, 29, 0.5));
 }
 
 /* Effet cascade pour que le texte apparaisse avec un petit décalage */
@@ -446,11 +503,9 @@ h1:nth-child(4) { animation-delay: 0.9s; }
     transform: translateY(0);
   }
 }
-.button-banner a{
-    color: white;
-    transform: scale(2); /* agrandissement */
+*button{
+  text-decoration: none !important;
 
-    
 }
 .products-cards{    /* CARTES DES PRODUITS   */
     display: flex;
@@ -623,8 +678,6 @@ h2{   /* LES DEUX TITRES H2 SUR LA PAGE D'ACCUEIL */
     opacity: 1;
     transform: translateY(0);
   }
-
-
 }
 input{
   padding-left: 5px;
@@ -870,17 +923,24 @@ form{   /* FORMULAIRE DU PANIER */
   padding-bottom: 9px;
   padding-left: 20%;
   padding-top: 9px;
-  background-color:rgb(245, 189, 105);
-  color: #303030;
+  background: rgba(173, 65, 7, 0.25); /* couleur translucide */
+  background: linear-gradient(to bottom, rgba(255,255,255,0.05), rgb(173, 65, 7));
+  border: 1px solid rgba(255, 255, 255, 0.3); /* bordure subtile */
   border-radius: 50px;
   margin-right: 10%;
+  margin-left: 550%;
   font-size: 13px;
   align-items: center;
   display: flex;
-  border: none;
   transition: 0.3s ease-in-out;
+  /* Effet glassmorphism */
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  /* Ombre pour relief */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
   animation: fadeSlide 1s forwards ease-in-out;
 }
+
 /* Effet cascade pour que le texte apparaisse avec un petit décalage */
 .li a:nth-child(4) { animation-delay: 0.9s; }
 
@@ -894,11 +954,14 @@ form{   /* FORMULAIRE DU PANIER */
     transform: translateY(0);
   } 
 }
+.login button a{
+  color: white;
+}
 .login button:hover{
-   color: white;
-   background-color: #a19d9d;
-   box-shadow: 5px 5px 3px #424141;
-   transform: translateX(-10px) scale(1.01);
+   background-color:#cb7a4e ;
+   transform: translateX(-10px) scale(1.05);
+   border: 1px solid rgba(255, 255, 255, 0.3); /* bordure subtile */
+
 }
 .pagelogin{
       background: #fff;
@@ -1129,3 +1192,6 @@ form{   /* FORMULAIRE DU PANIER */
     .create-account:hover {
       background-color: #36a420;
     }
+  footer a:hover{
+    text-decoration: underline;
+  }
