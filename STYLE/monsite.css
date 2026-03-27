@@ -142,35 +142,35 @@ body{
   animation-delay: 0s;                      /* Démarre immédiatement */
 }
 .slide2 {
-  background-image: url('../IMAGE/BANNER90.png'); /* Deuxième image */
+  background-image: url('../IMAGE/sand.png'); /* Deuxième image */
   animation-delay: 4s;                      /* Démarre après 4 secondes */
 }
 .slide3 {
-  background-image: url('../IMAGE/11sec.png'); /* Troisième image */
+  background-image: url('../IMAGE/H.png'); /* Troisième image */
   animation-delay: 8s;                      /* Démarre après 8 secondes */
 }
 .slide4 {
-  background-image: url('../IMAGE/BANNERT.png'); /* quatrième image */
+  background-image: url('../IMAGE/B.png'); /* quatrième image */
   animation-delay: 12s;                      /* Démarre après 12 secondes */
 }
 .slide5 {
-  background-image: url('../IMAGE/BANNER00.png'); /* cinquième image */
+  background-image: url('../IMAGE/D.png'); /* cinquième image */
   animation-delay: 16s;                      /* Démarre après 16 secondes */
 }
 .slide6 {
-  background-image: url('../IMAGE/BANNER30.png'); /* Sixième image */
+  background-image: url('../IMAGE/Eprime.png'); /* Sixième image */
   animation-delay: 20s;                      /* Démarre après 20 secondes */
 }
 .slide7 {
-  background-image: url('../IMAGE/BANNER50.png'); /* 7ème image */
+  background-image: url('../IMAGE/F.png'); /* 7ème image */
   animation-delay: 24s;                      /* Démarre après 24 secondes */
 }
 .slide8 {
-  background-image: url('../IMAGE/BANNER80.png'); /* 8ème image */
+  background-image: url('../IMAGE/G.png'); /* 8ème image */
   animation-delay: 28s;                      /* Démarre après 28 secondes */
 }
 .slide9 {
-  background-image: url('../IMAGE/BANNERRRR.png'); /* 8ème image */
+  background-image: url('../IMAGE/C.png'); /* 8ème image */
   animation-delay: 32s;                      /* Démarre après 28 secondes */
 }
 /* Animation de fondu */
