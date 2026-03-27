@@ -2,6 +2,7 @@ body{
     background-color:rgb(255, 222, 178);/* ARRIERE PLAN DE TOUTE LA PAGE */
     font-family:'Roboto', 'Open Sans', Arial, sans-serif;
     line-height: 1.5em;
+    user-select: none;
 }
 *{  /* TOUT QU'IL N'Y AIT PAS D'ESPACE A LINTERIEUR NI A L'EXTERIEUR DE TOUS LES ELEMENTS HTML */
     padding: 0;
