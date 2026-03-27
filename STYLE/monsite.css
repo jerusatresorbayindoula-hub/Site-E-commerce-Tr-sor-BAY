@@ -153,7 +153,7 @@ body{
   animation-delay: 12s;                      /* Démarre après 12 secondes */
 }
 .slide5 {
-  background-image: url('../IMAGE/BANNER20.png'); /* cinquième image */
+  background-image: url('../IMAGE/BANNER00.png'); /* cinquième image */
   animation-delay: 16s;                      /* Démarre après 16 secondes */
 }
 .slide6 {
