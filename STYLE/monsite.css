@@ -90,7 +90,7 @@ body{
       bottom: -2px; /* place la ligne juste sous le texte */
       width: 0;
       top: 80%;
-      height: 1.5px;
+      height: 3px;
       background-color:#ab5628; ;
       transition: width 0.3s ease; /* animation fluide */
     }
@@ -258,7 +258,7 @@ li:hover , a:hover{ /* POUR FAIRE UN SURVOL SUR LA LISTE DU MENU NAVBAR*/
       bottom: -2px; /* place la ligne juste sous le texte */
       width: 0;
       top: 100%;
-      height: 1.4px;
+      height: 3px;
       background-color: #ab5628; ;
       transition: width 0.3s ease; /* animation fluide */
     }
@@ -436,7 +436,7 @@ h1:nth-child(4) { animation-delay: 0.9s; }
 }
 
 .defile i {
-  color: rgb(225, 148, 65);
+  color: rgb(249, 211, 170);
   font-size: 20px;
   margin-right: 10px;
 }
